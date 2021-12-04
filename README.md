@@ -14,3 +14,4 @@ npm start (ako se sta treba ispravljat)
 
 npm run build
 ```
+![Screenshot 1](https://i.imgur.com/zMFO04f.png?raw=true)
