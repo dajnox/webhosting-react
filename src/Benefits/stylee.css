@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+.main-title {
+    margin: 0 auto;
+    width: 100%;
+    padding-bottom: 60px;
+}
+
+.main-title h2 {
+    font-size: 36px;
+    color: #0f163b;
+    padding: 1rem 0 1rem 0;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+}
+
+.main-title span {
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    color: #006cff;
+    font-weight: 600;
+}
+
+.main-title p {
+    font-family: 'Poppins', sans-serif;
+    color: #0f163b;
+    font-weight: 400;
+} 
+
+.benefiti {
+    margin-bottom: 10rem;
+    height: 100%;
+}
+
+.benefiti .benbox-container {
+    text-align: start;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0px 30px 10px #00000036;
+    height: 100%;
+    
+}
+
+.benefiti .benbox-container::before{
+    transition: all .5s ease-in-out;
+}
+
+.benefiti .benbox-container:hover{
+    transition: all .2s ease-in-out;
+    transform: scale(1.1);
+
+}
+
+.benefiti .benbox-container:focus{
+    transition: all .2s ease-in-out;
+    transform: scale(1.1);
+}
+
+
+
+.benefiti .benbox-container .benboxslika {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 0.5rem;
+    width: 50%;
+    padding-bottom: 3rem;
+}
+
+.benefiti .benbox-container h4 {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #0f163b;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.benefiti .benbox-container p {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #0f163bb0;
+    font-size: 15px;
+
+}
+
+
+

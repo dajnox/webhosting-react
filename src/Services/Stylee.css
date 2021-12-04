@@ -1,0 +1,125 @@
+.services {
+    background: url("../images/bg/bgservice.png") no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    -o-background-size: cover;
+    padding: 4rem 0 4rem 0;
+    background-size: cover;
+}
+
+.services .card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0px 30px 10px #b4b4b436;
+    margin-bottom: 2rem;
+}
+
+.services .card:hover{
+    transition: all .2s ease-in-out;
+    transform: scale(1.1);
+}
+
+.services .card-header {
+    border-radius: 10px;
+    background: transparent;
+    border: none;
+    padding-top: 2rem;
+}
+
+.services .card-header .card-title {
+    font-family: 'Poppins', sans-serif;
+    color: #0f163b;
+    font-weight: 700;
+}
+
+.services .card-header .card-img {
+    width: 70%;
+    padding: 2rem 0 2rem 0;
+}
+
+.services .card .card-body {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.services .card-body .card-price  {
+    font-family: 'Poppins', sans-serif;
+}
+
+.services .card-body .card-price li strong {
+    color: #0f163b;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.services .card .card-body ul {
+    list-style: none;
+}
+
+.services .card .card-body li {
+    color: #676b819e;
+    font-size: 13px;
+
+}
+
+.services .card-footer {
+    background: transparent;
+    border: none;
+    padding: 2rem;
+}
+
+.services .card-footer .btn-primary {
+    border-color: #0090ff;
+    background-color: #0090ff;
+    font-family: 'Poppins';
+    border-radius: 2rem;
+    width: 10rem;
+}
+
+.services .card-footer .btn-primary:hover {
+    background-color: #ffffff;
+    border-color: #0090ff;
+    color: #0f163b;
+}
+
+.services .card-active {
+    background-color: #0090ff;
+    border-color: #0090ff;
+    color: #fff;
+}
+
+.services .card-active .card-header .card-title {
+    color: #fff;
+}
+
+.services .card-active .card-body li {
+    color: #fff;
+}
+
+.services .card-active .card-body .card-price li strong {
+    color: #fff;
+}
+
+.services .card-active .card-footer .btn-primary {
+    background-color: transparent;
+    border-color: #fff;
+}
+
+.services .card-active .card-footer .btn-primary:hover {
+    background-color: #ffffff;
+    color: #0f163b;
+}
+
+.services .card-active .card-header .badge {
+    position: absolute;
+    transform: rotate(
+45deg);
+    left: 16.5rem;
+    top: 20px;
+    width: 7rem;
+    color: #fff;
+    background: #ff8400;
+    font-weight: 400;
+    text-transform: uppercase;
+}

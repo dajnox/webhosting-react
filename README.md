@@ -1,0 +1,2 @@
+Hvala na kupnji!
+

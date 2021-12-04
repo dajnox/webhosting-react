@@ -1,0 +1,40 @@
+.promo {
+    padding: 7rem 0;
+    background-color: #1962f6;
+    font-family: 'Poppins';
+    color: #fff;
+}
+
+.promo h3 {
+    font-family: 'Poppins';
+    color: #fff;
+    font-weight: 700;
+
+
+}
+
+.promo p {
+    font-family: 'Poppins';
+    
+}
+
+.promo img {
+    width: 50%;
+    display: block;
+    float: right;
+    margin: auto;
+}
+
+.promo .btn-primary-outline {
+    background: #fff;
+    border-color: #fff;
+    border-radius: 15px;
+    padding: 10px;
+    color: #1962f6;
+    width: 13rem;
+}
+
+.prom .btn-primary-outline:hover {
+    border-color: #fff;
+    background: #1962f6;
+}

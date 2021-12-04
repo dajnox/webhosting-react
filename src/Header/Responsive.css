@@ -1,0 +1,55 @@
+/*
+    Responsive CSS 
+*/
+
+@media screen and (max-width:1500px) {
+
+}
+
+@media screen and (max-width:1400px) {
+
+}
+@media screen and (max-width:1199px) {
+    
+}
+@media screen and (max-width:1200px) {
+
+}
+@media screen and (max-width:991px) {
+ 
+
+}
+@media only screen and (max-width:767px) {
+
+}
+
+@media only screen and (max-width:768px) {
+
+}
+
+@media only screen and (max-width:580px) {
+    
+}
+@media only screen and (max-width:400px) {
+    .header .header-content .top-imagecontainer {
+        display: none;
+    }
+
+    .btn-top {
+        margin-right: 0;
+    }
+
+    .header .header-content .toptext-headTitle h3 {
+        text-align: center;
+    }
+
+    .main-title {
+        width: auto;
+    }
+
+}
+@media only screen and (max-width:350px) {
+    .main-title {
+        width: auto;
+    }
+}

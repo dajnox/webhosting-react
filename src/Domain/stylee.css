@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+.findnewdomainname {
+    background: linear-gradient(90deg, #192eab, #14106e);
+    font-family: 'Poppins', sans-serif;
+    padding: 5rem 0 1rem 0;
+}
+
+.findnewdomainname .maintitledomain {
+    margin-bottom: -4rem;
+}
+
+.findnewdomainname .maintitledomain h2{
+    color: #ffff;
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    text-align: center;
+}
+
+.findnewdomainname .maintitledomain p {
+    color: #ffff;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    text-align: center;
+}
+
+.domain-section{
+    padding: 30px 0;
+    text-align: center;
+    z-index: 99;
+    position: relative;
+}
+
+.domain-search-holder ul {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    text-align: center;
+    padding-top: 2rem;
+    list-style: none;
+}
+
+.domain-search-holder li {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.domain-section .big-title{
+    text-align: center;
+    color: #fff;
+    font-size: 26px;
+    text-transform: uppercase;
+    font-weight: 200;
+}
+
+.domain-section .head-light-title{
+    color: #fff;
+    font-size: 55px;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 65px;
+    margin-bottom: 20px;
+}
+.domain-section .head-light-title>span{
+    font-weight:300;
+}
+
+.domain-section .big-title>span{
+    font-weight: 400;
+}
+
+#domain-search{
+    margin: 105px auto;
+    max-width: 790px;
+    position: relative;
+}
+
+
+#domain-search input[type="text"] {
+    height: 53px;
+    width: 100%;
+    border: 0;
+    border-radius: 58px;
+    padding: 5px 30px;
+    font-size: 14px;
+    background: #fff;
+    z-index: 2;
+    position: relative;
+}
+
+#domain-search select{
+    z-index: 5;
+    position: absolute;
+    top: 4px;
+    height: 40px;
+    right: 8.5rem;
+    padding: 0 25px;
+    font-size: 15px;
+    border: 0;
+    color: #000;
+    border-radius: 60px;
+}
+
+
+
+#domain-search select:focus {
+	outline: none;
+}
+
+#domain-search:after {
+    content: '';
+    width: 81px;
+    height: 79px;
+    background: url() no-repeat top center;
+    position: absolute;
+    left: 28px;
+    top: -76px;
+    z-index: 1;
+}
+
+#domain-search input[type="text"]:focus {
+	outline: none;
+}
+
+
+#domain-search button {
+    position: absolute;
+    right: 5px;
+    top: 3.5px;
+    background: #1962f6;
+    border: 0;
+    color: #fff;
+    height: 46px;
+    border-radius: 90px;
+    width: 7rem;
+    opacity: 0.7;
+    z-index: 3;
+}
+
+
+#domain-search button:focus {
+	outline: none;
+}
+
+#domain-search button:hover {
+	opacity: 1;
+}

@@ -1,0 +1,20 @@
+.footer {
+    background-color: #1962f6;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+.footer h5 {
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.footer p {
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+}
